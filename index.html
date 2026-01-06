@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BMW | The Ultimate Driving Machine</title>
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #0b0d10;
+    color: #e6e6e6;
+}
+
+/* MAIN CONTAINER */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    height: 12vh;
+    background: linear-gradient(90deg, #000428, #004e92);
+}
+
+/* BMW LOGO (CSS CIRCLE) */
+.logo {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+}
+
+.bmw-logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 4px solid #000;
+    background: conic-gradient(
+        #0066B1 0deg 90deg,
+        #ffffff 90deg 180deg,
+        #0066B1 180deg 270deg,
+        #ffffff 270deg 360deg
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #000;
+    font-size: 12px;
+}
+
+/* HEADER TITLE */
+.heading {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* MENU */
+.menu {
+    height: 7vh;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.menu span {
+    color: #4da3ff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* SECTIONS */
+.sections {
+    display: flex;
+    height: 18vh;
+}
+
+.section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.section1 { background: #1c1f26; }
+.section2 { background: #242933; }
+.section3 { background: #2b3240; }
+
+/* CONTENT AREA */
+.content-area {
+    flex: 1;
+    display: flex;
+}
+
+/* MAIN CONTENT */
+.content {
+    width: 75%;
+    background: #0f141b;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.content h2 {
+    color: #4da3ff;
+    margin-bottom: 15px;
+}
+
+.content p {
+    line-height: 1.9;
+    font-size: 16px;
+    color: #d0d0d0;
+    margin-bottom: 15px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 25%;
+    background: #151a22;
+    padding: 30px;
+    border-left: 1px solid #2a2a2a;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    color: #4da3ff;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #1f2630;
+    border-left: 4px solid #4da3ff;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    height: 6vh;
+    background: #0b0d10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #2a2a2a;
+    color: #888;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <div class="bmw-logo">BMW</div>
+        </div>
+        <div class="heading">The Ultimate Driving Machine</div>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu">
+        <span>HOME</span>
+        <span>MODELS</span>
+        <span>INNOVATION</span>
+        <span>PERFORMANCE</span>
+        <span>CONTACT</span>
+    </div>
+
+    <!-- SECTIONS -->
+    <div class="sections">
+        <div class="section section1">BMW M Series</div>
+        <div class="section section2">BMW i – Electric Mobility</div>
+        <div class="section section3">Luxury Sedans & SUVs</div>
+    </div>
+
+    <!-- CONTENT + SIDEBAR -->
+    <div class="content-area">
+
+        <div class="content">
+            <h2>Latest BMW Updates</h2>
+
+            <p>
+                BMW continues to evolve its lineup with a strong focus on performance,
+                digital innovation, and sustainable mobility. The brand blends motorsport
+                DNA with everyday luxury, delivering vehicles that are both thrilling
+                and refined.
+            </p>
+
+            <p>
+                The BMW M Series has seen major upgrades with improved power delivery,
+                adaptive suspension systems, and sharper chassis tuning. Models like
+                the M3 and M4 now offer enhanced track performance while remaining
+                practical for daily driving.
+            </p>
+
+            <p>
+                BMW’s electric portfolio under the BMW i brand is expanding rapidly.
+                Vehicles such as the BMW i4 and iX feature long driving ranges, fast
+                charging capability, and cutting-edge driver assistance technologies.
+            </p>
+
+            <p>
+                Inside the cabin, BMW’s curved digital display powered by iDrive 8
+                provides an intuitive, driver-focused interface that seamlessly
+                integrates navigation, infotainment, and vehicle settings.
+            </p>
+
+            <p>
+                With continued advancements in electrification, lightweight materials,
+                and autonomous driving features, BMW remains at the forefront of
+                modern automotive engineering.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h3>BMW Highlights</h3>
+            <ul>
+                <li>0–100 km/h in under 4 seconds</li>
+                <li>iDrive 8 Curved Display</li>
+                <li>Hybrid & Electric Powertrains</li>
+                <li>Adaptive M Suspension</li>
+                <li>Advanced Driver Assistance Systems</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 BMW | Precision • Performance • Passion
+    </div>
+
+</div>
+
+</body>
+</html>
